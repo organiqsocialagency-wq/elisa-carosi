@@ -4,7 +4,7 @@ La pagina è in `index.html`; foto, texture e video sono in `media/`. `richiesta
 
 ## Interfaccia
 
-Lora è usato per i titoli, Manrope per testi e controlli e Allura per le firme decorative. Le card chiuse mostrano foto, titolo, requisiti sintetici e selettore quantità; le descrizioni e le animazioni SVG dedicate compaiono all'apertura. Il bordo luminoso segue il puntatore e usa oro, rosa e borgogna. Sul desktop le sette card formano una griglia a tre colonne; dopo la prima selezione diventano una colonna e il preventivo compare a destra. Sul mobile resta l'elenco a una colonna. Il nastro SVG accompagna il gradiente tra tema chiaro e scuro, si ferma fuori schermo e ha un comando pausa. Le animazioni rispettano la preferenza di sistema per il movimento ridotto.
+Lora è usato per i titoli, Manrope per testi e controlli e Allura per le firme decorative. I font sono serviti localmente da `fonts/`, con le licenze SIL OFL incluse. Le card chiuse mostrano foto, titolo, requisiti sintetici e selettore quantità; le descrizioni e le animazioni SVG dedicate compaiono all'apertura. Il bordo luminoso segue il puntatore e usa oro, rosa e borgogna. Sul desktop le sette card formano una griglia a tre colonne; dopo la prima selezione diventano una colonna e il preventivo compare a destra. Sul mobile resta l'elenco a una colonna. Il nastro SVG accompagna il gradiente tra tema chiaro e scuro, si ferma fuori schermo e ha un comando pausa. Le animazioni rispettano la preferenza di sistema per il movimento ridotto.
 
 ## Galleria e contenuti verificabili
 
@@ -26,7 +26,7 @@ Il massimo complessivo è di **4 performance**, sommando tutte le discipline (ae
 
 ## Pubblicazione
 
-`main` su GitHub aggiorna GitHub Pages. Il dominio `elisacarosiperformer.it` usa invece il repository Git di cPanel nella cartella `repositories/elisa-carosi`. Per aggiornarlo, in cPanel apri **Git Version Control → Elisa Carosi → Pull or Deploy**, scegli **Update from Remote** e poi **Deploy HEAD Commit**. `.cpanel.yml` esegue `deploy-cpanel.sh`, che copia solo `index.html`, `richiesta.php`, `robots.txt`, `sitemap.xml` e `media/` in `public_html` e mantiene WordPress e i suoi file intatti. Se necessario, imposta `index.html` come homepage e conserva una copia di `.htaccess` fuori dalla cartella pubblica.
+`main` su GitHub aggiorna GitHub Pages. Il dominio `elisacarosiperformer.it` usa invece il repository Git di cPanel nella cartella `repositories/elisa-carosi`. Per aggiornarlo, in cPanel apri **Git Version Control → Elisa Carosi → Pull or Deploy**, scegli **Update from Remote** e poi **Deploy HEAD Commit**. `.cpanel.yml` esegue `deploy-cpanel.sh`, che copia solo `index.html`, `richiesta.php`, `robots.txt`, `sitemap.xml`, `media/` e `fonts/` in `public_html` e mantiene WordPress e i suoi file intatti. Se necessario, imposta `index.html` come homepage e conserva una copia di `.htaccess` fuori dalla cartella pubblica.
 
 Il push su GitHub da solo non aggiorna automaticamente il dominio cPanel.
 
